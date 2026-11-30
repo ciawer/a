@@ -1,0 +1,15 @@
+name: OnhcetPrefixes
+version: '1.0.0'
+main: ru.onhcet.prefixes.OnhcetPrefixes
+api-version: '1.21'
+authors: [ONHCET]
+description: Префиксы в чате, табе и над головой для ONHCET SMP
+commands:
+  prefix:
+    description: Выдать или удалить префикс игроку
+    usage: /prefix <ник> <префикс|clear>
+    permission: onhcet.prefix
+permissions:
+  onhcet.prefix:
+    description: Доступ к команде /prefix
+    default: op
